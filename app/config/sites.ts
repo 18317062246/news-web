@@ -39,7 +39,7 @@ export const cityRegistry: SiteConfig[] = [
     features: { search: false, citySwitch: false, sidebar: false }
   },
   {
-    key: 'tj', apiCity: 'tj', cityName: '天津', enabled: true,
+    key: 'tj', apiCity: 'tj', cityName: '天津', enabled: false,
     navTitle: '天津资讯', title: '天津房地产资讯',
     seoKeywords: '天津最新房产新闻,天津房产资讯,天津楼市政策,天津房产资讯,天津房地产新闻',
     seoDescription: '天津房产新闻,天津中原地产提供最及时天津房产新闻、天津房地产资讯，为您解读天津房产最新政策，预测天津房价走势，分析天津楼市成交数据。中原地产最资深最可靠的房地产网站。',
@@ -48,7 +48,7 @@ export const cityRegistry: SiteConfig[] = [
     features: { search: false, citySwitch: false, sidebar: false }
   },
   {
-    key: 'sh', apiCity: 'sh', cityName: '上海', enabled: true,
+    key: 'sh', apiCity: 'sh', cityName: '上海', enabled: false,
     navTitle: '上海资讯', title: '上海房地产资讯',
     seoKeywords: '上海最新房产新闻,上海房产资讯,上海楼市政策,上海房产资讯,上海房地产新闻',
     seoDescription: '上海房产新闻,上海中原地产提供最及时上海房产新闻、上海房地产资讯，为您解读上海房产最新政策，预测上海房价走势，分析上海楼市成交数据。中原地产最资深最可靠的房地产网站。',
@@ -57,7 +57,7 @@ export const cityRegistry: SiteConfig[] = [
     features: { search: false, citySwitch: false, sidebar: false }
   },
   {
-    key: 'bj', apiCity: 'bj', cityName: '北京', enabled: true,
+    key: 'bj', apiCity: 'bj', cityName: '北京', enabled: false,
     navTitle: '北京资讯', title: '北京房地产资讯',
     seoKeywords: '北京最新房产新闻,北京房产资讯,北京楼市政策,北京房产资讯,北京房地产新闻',
     seoDescription: '北京房产新闻,北京中原地产提供最及时北京房产新闻、北京房地产资讯，为您解读北京房产最新政策，预测北京房价走势，分析北京楼市成交数据。中原地产最资深最可靠的房地产网站。',
