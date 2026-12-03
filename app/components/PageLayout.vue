@@ -85,7 +85,7 @@ const formattedReleaseDate = computed(() => {
             </a>
             &nbsp;
             <a
-                href="https://static.centanet.com/pcweb/test/20211230182121/images/licencephoto.jpg?v20211230182121"
+                href="https://static.centanet.com/pcweb/images/licencephoto.jpg"
                 target="_blank"
                 rel="noreferrer"
             >
